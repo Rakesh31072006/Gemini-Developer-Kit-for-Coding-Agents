@@ -1,0 +1,6 @@
+{
+  "name": "SkillMCP",
+  "description": "Developer companion for official Gemini API Agent Skills, Live Docs MCP server integration, setup generators, and live SDK guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
